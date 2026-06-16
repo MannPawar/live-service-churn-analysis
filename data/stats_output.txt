@@ -1,0 +1,79 @@
+﻿=== CATEGORY DISTRIBUTION ===
+Design & Progression: 70 (49.6%)
+Technical Stability: 50 (35.5%)
+Genre Friction: 21 (14.9%)
+
+Total insights: 141
+Total unique games: 47
+
+=== ANALYSIS CSV ===
+
+Top 10 HIGHEST churn (veterans leaving):
+  Dota 2: 68.5% sent, 2625.9hr churn
+  Hearts of Iron IV: 91.5% sent, 705.8hr churn
+  Rocket League: 66.0% sent, 617.65hr churn
+  Warframe: 91.5% sent, 402.3hr churn
+  War Thunder: 71.5% sent, 352.9hr churn
+  Counter-Strike 2: 79.0% sent, 340.79999999999995hr churn
+  Apex Legends: 54.5% sent, 329.2hr churn
+  Dead by Daylight: 82.5% sent, 305.4hr churn
+  Marvel Rivals: 59.5% sent, 297.4hr churn
+  The Sims 4: 41.0% sent, 293.4hr churn
+
+Top 10 LOWEST churn (early dropoff):
+  VRChat: 83.5% sent, 1.4hr churn
+  Subnautica: 98.0% sent, 4.65hr churn
+  Deep Rock Galactic: 94.5% sent, 5.7hr churn
+  Farming Simulator 25: 89.5% sent, 6.0hr churn
+  Crimson Desert: 92.9% sent, 7.9hr churn
+  The Forest: 94.0% sent, 8.35hr churn
+  Wallpaper Engine: 97.0% sent, 8.850000000000001hr churn
+  Gray Zone Warfare: 80.8% sent, 9.0hr churn
+  Bongo Cat: 95.0% sent, 9.7hr churn
+  Euro Truck Simulator 2: 97.0% sent, 15.75hr churn
+
+LOWEST sentiment (most negative):
+  The Sims 4: 41.0% sent, 293.4hr churn
+  Overwatch 2: 47.5% sent, 31.6hr churn
+  Call of Duty: 48.5% sent, 231.2hr churn
+  EA SPORTS FC 25: 49.0% sent, 49.0hr churn
+  Apex Legends: 54.5% sent, 329.2hr churn
+  Marvel Rivals: 59.5% sent, 297.4hr churn
+  Delta Force: 62.5% sent, 37.4hr churn
+  ARC Raiders: 63.0% sent, 128.8hr churn
+
+HIGHEST sentiment (most positive):
+  Stardew Valley: 98.0% sent, 32.2hr churn
+  Subnautica: 98.0% sent, 4.65hr churn
+  Cyberpunk 2077: 97.5% sent, 57.8hr churn
+  Euro Truck Simulator 2: 97.0% sent, 15.75hr churn
+  Wallpaper Engine: 97.0% sent, 8.850000000000001hr churn
+  FiveM: 95.5% sent, 48.55hr churn
+  Terraria: 95.5% sent, 46.8hr churn
+  Phasmophobia: 95.5% sent, 22.7hr churn
+
+=== GENRE FRICTION GAMES ===
+  Dota 2: Negative community perception and low retention
+  Crimson Desert: Conflicting Genre Expectations
+  Slay the Spire 2: Genre friction due to conflicting expectations with the roguelike genre and the first game
+  ARC Raiders: Aggressive community and poor matchmaking
+  Rainbow Six Siege: Genre friction from conflicting player expectations and core mechanic changes
+  Geometry Dash: Conflicting genre expectations
+  War Thunder: Lack of Innovation and Boring Gameplay
+  Dead by Daylight: Genre friction due to conflicting expectations of balanced gameplay.
+  House Flipper: DLC requirements for achievements and genre misalignment with free alternatives
+  Wallpaper Engine: Conflicting expectations between the dynamic wallpaper genre and rigid system limitations,
+  Team Fortress 2: Loss of Classic Gameplay Experience
+  DayZ: Sparse item interactions and conflicting genre expectations make the game feel empty and u
+  Call of Duty: Conflicting genre expectations and disappointment with game modes like Warzone and Zombies
+  VRChat: Conflicting community guidelines and admin enforcement undermining expected freedom in soc
+  ELDEN RING: Genre misalignment and repetitive gameplay conflict player expectations, reducing emotiona
+  Euro Truck Simulator 2: Conflicting genre expectations, as players anticipate a smooth simulation experience but e
+  Terraria: The game is perceived as a cheaper, inferior version of Minecraft, leading to disappointme
+  Sid Meier's Civilization VI: Boring gameplay and genre conflicts reducing engagement.
+  Cyberpunk 2077: Poor driving mechanics
+  Lethal Company: Conflicting genre expectations between horror systems and gameplay mechanics.
+  Subnautica: Genre mismatch and unmet expectations for survival elements
+
+Median churn across Top 50: 47.675 hrs
+Mean sentiment across Top 50: 82.3%
